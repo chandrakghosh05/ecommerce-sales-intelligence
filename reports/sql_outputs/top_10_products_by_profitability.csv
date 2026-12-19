@@ -1,0 +1,11 @@
+product_id,product_name,category,units_sold,net_sales,estimated_cogs,estimated_gross_profit,estimated_gross_margin_pct
+PROD0045,Face Cleanser Model 45,Beauty,759,341599.00,156133.89,185465.11,54.29
+PROD0037,Desk Lamp Model 37,Home & Kitchen,685,309591.59,132280.35,177311.24,57.27
+PROD0021,Water Bottle Model 21,Sports,646,234120.50,98592.52,135527.98,57.89
+PROD0010,Moisturizer Model 10,Beauty,716,298334.36,163090.48,135243.88,45.33
+PROD0007,Backpack Model 7,Sports,554,234082.86,99188.16,134894.70,57.63
+PROD0024,Casual Shirt Model 24,Clothing,710,311168.55,179012.30,132156.25,42.47
+PROD0029,Yoga Mat Model 29,Sports,760,299370.72,175871.60,123499.12,41.25
+PROD0019,Smart Watch Model 19,Electronics,644,291663.09,180081.72,111581.37,38.26
+PROD0017,Office Chair Model 17,Home & Kitchen,665,310050.93,199952.20,110098.73,35.51
+PROD0048,Moisturizer Model 48,Beauty,722,299327.84,193127.78,106200.06,35.48

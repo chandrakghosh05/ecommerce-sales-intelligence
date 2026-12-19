@@ -1,0 +1,11 @@
+product_id,product_name,category,total_orders,units_sold,gross_sales,discounts,net_sales
+PROD0045,Face Cleanser Model 45,Beauty,240,759,367113.12,25514.12,341599.00
+PROD0024,Casual Shirt Model 24,Clothing,220,710,336731.70,25563.15,311168.55
+PROD0017,Office Chair Model 17,Home & Kitchen,213,665,332367.00,22316.07,310050.93
+PROD0037,Desk Lamp Model 37,Home & Kitchen,228,685,334232.05,24640.47,309591.59
+PROD0029,Yoga Mat Model 29,Sports,252,760,321358.40,21987.68,299370.72
+PROD0048,Moisturizer Model 48,Beauty,237,722,319412.80,20084.96,299327.84
+PROD0010,Moisturizer Model 10,Beauty,234,716,322450.60,24116.24,298334.36
+PROD0019,Smart Watch Model 19,Electronics,211,644,313286.68,21623.59,291663.09
+PROD0012,Yoga Mat Model 12,Sports,209,611,272964.25,20461.15,252503.10
+PROD0022,Running Shoes Model 22,Sports,219,643,268375.34,20263.80,248111.54

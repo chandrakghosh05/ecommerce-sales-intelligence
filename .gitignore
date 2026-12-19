@@ -1,0 +1,40 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local datasets and intermediate files
+/data/
+
+# Generated audit exports - review before publishing
+/reports/*.csv
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+# Local database backups and reload scripts
+/backups/
+
+# Record-level audit exports (may contain sensitive data)
+/reports/data_check_csv_files/
+
+# Temporary or backup Python scripts
+/python/*_backup.py
+
+# Obsolete monolithic SQL file
+/sql/sql_file.sql

@@ -1,0 +1,2 @@
+total_products,products_with_unit_cost,products_missing_unit_cost,products_with_invalid_unit_cost,products_with_list_price,products_where_cost_exceeds_list_price
+50,50,0,0,50,0

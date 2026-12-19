@@ -1,0 +1,11 @@
+product_id,product_name,category,total_orders,units_sold,gross_sales,discounts,net_sales
+PROD0006,Cotton T-Shirt Model 6,Clothing,223,653,14823.10,925.03,13898.08
+PROD0049,Sunscreen Model 49,Beauty,197,578,18594.26,1557.03,17037.23
+PROD0046,Coffee Maker Model 46,Needs Review,193,570,19813.20,1282.64,18530.56
+PROD0030,Wireless Headphones Model 30,Electronics,242,739,23854.92,1497.79,22357.13
+PROD0001,Smart Watch Model 1,Electronics,231,731,31389.14,2593.58,28795.56
+PROD0009,Moisturizer Model 9,Beauty,208,631,44226.79,3255.68,40971.11
+PROD0026,Yoga Mat Model 26,Sports,227,700,49931.00,3530.84,46400.17
+PROD0036,Laptop Stand Model 36,Home & Kitchen,225,650,52260.00,3915.48,48344.52
+PROD0028,Water Bottle Model 28,Sports,221,640,60089.60,4595.92,55493.68
+PROD0023,Travel Mug Model 23,Home & Kitchen,235,739,66037.04,4959.48,61077.56

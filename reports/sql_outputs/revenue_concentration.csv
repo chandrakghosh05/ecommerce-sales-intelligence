@@ -1,0 +1,51 @@
+product_id,product_name,category,net_sales,revenue_share_pct,cumulative_revenue_pct
+PROD0045,Face Cleanser Model 45,Beauty,341599.00,4.26,4.26
+PROD0024,Casual Shirt Model 24,Clothing,311168.55,3.88,8.14
+PROD0017,Office Chair Model 17,Home & Kitchen,310050.93,3.87,12.00
+PROD0037,Desk Lamp Model 37,Home & Kitchen,309591.59,3.86,15.86
+PROD0029,Yoga Mat Model 29,Sports,299370.72,3.73,19.59
+PROD0048,Moisturizer Model 48,Beauty,299327.84,3.73,23.33
+PROD0010,Moisturizer Model 10,Beauty,298334.36,3.72,27.04
+PROD0019,Smart Watch Model 19,Electronics,291663.09,3.64,30.68
+PROD0012,Yoga Mat Model 12,Sports,252503.10,3.15,33.83
+PROD0022,Running Shoes Model 22,Sports,248111.54,3.09,36.92
+PROD0042,Casual Shirt Model 42,Clothing,247632.56,3.09,40.01
+PROD0018,Backpack Model 18,Sports,243257.09,3.03,43.04
+PROD0021,Water Bottle Model 21,Sports,234120.50,2.92,45.96
+PROD0007,Backpack Model 7,Sports,234082.86,2.92,48.88
+PROD0004,Office Chair Model 4,Home & Kitchen,231939.23,2.89,51.77
+PROD0003,Water Bottle Model 3,Sports,197298.28,2.46,54.23
+PROD0020,Face Cleanser Model 20,Beauty,190881.33,2.38,56.61
+PROD0031,Yoga Mat Model 31,Sports,184794.48,2.30,58.91
+PROD0038,Laptop Stand Model 38,Needs Review,181892.68,2.27,61.18
+PROD0011,Bluetooth Speaker Model 11,Electronics,179445.40,2.24,63.42
+PROD0016,Water Bottle Model 16,Sports,177482.08,2.21,65.63
+PROD0047,Sunscreen Model 47,Beauty,171554.28,2.14,67.77
+PROD0015,Laptop Stand Model 15,Home & Kitchen,168690.46,2.10,69.87
+PROD0033,Desk Lamp Model 33,Home & Kitchen,157664.62,1.97,71.84
+PROD0013,Casual Shirt Model 13,Clothing,153771.93,1.92,73.75
+PROD0032,Face Serum Model 32,Beauty,153275.03,1.91,75.66
+PROD0034,Sunscreen Model 34,Beauty,151583.05,1.89,77.55
+PROD0044,Sunscreen Model 44,Beauty,150209.01,1.87,79.43
+PROD0043,Running Jacket Model 43,Clothing,146885.99,1.83,81.26
+PROD0035,Jeans Model 35,Clothing,139577.55,1.74,83.00
+PROD0027,Running Shoes Model 27,Sports,137598.81,1.72,84.71
+PROD0005,Yoga Mat Model 5,Sports,126612.20,1.58,86.29
+PROD0050,Water Bottle Model 50,Sports,125221.55,1.56,87.85
+PROD0002,Desk Lamp Model 2,Home & Kitchen,123559.28,1.54,89.39
+PROD0039,Face Serum Model 39,Beauty,94157.55,1.17,90.57
+PROD0040,Wireless Headphones Model 40,Electronics,87834.62,1.09,91.66
+PROD0025,Coffee Maker Model 25,Home & Kitchen,82136.80,1.02,92.68
+PROD0041,Backpack Model 41,Sports,80991.08,1.01,93.69
+PROD0014,Running Jacket Model 14,Clothing,77496.30,0.97,94.66
+PROD0008,Office Chair Model 8,Home & Kitchen,75428.21,0.94,95.60
+PROD0023,Travel Mug Model 23,Home & Kitchen,61077.56,0.76,96.36
+PROD0028,Water Bottle Model 28,Sports,55493.68,0.69,97.05
+PROD0036,Laptop Stand Model 36,Home & Kitchen,48344.52,0.60,97.66
+PROD0026,Yoga Mat Model 26,Sports,46400.17,0.58,98.23
+PROD0009,Moisturizer Model 9,Beauty,40971.11,0.51,98.75
+PROD0001,Smart Watch Model 1,Electronics,28795.56,0.36,99.10
+PROD0030,Wireless Headphones Model 30,Electronics,22357.13,0.28,99.38
+PROD0046,Coffee Maker Model 46,Needs Review,18530.56,0.23,99.61
+PROD0049,Sunscreen Model 49,Beauty,17037.23,0.21,99.83
+PROD0006,Cotton T-Shirt Model 6,Clothing,13898.08,0.17,100.00
